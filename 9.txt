@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+struct Rectangle {
+    double width;
+    double height;
+};
+double yuzaniHisobla(struct Rectangle r) {
+    return r.width * r.height;
+}
+int main() {
+    struct Rectangle rect;
+    printf("Enini kiriting: ");
+    scanf("%lf", &rect.width);
+    printf("Bo'yini kiriting: ");
+    scanf("%lf", &rect.height);
+    double yuza = yuzaniHisobla(rect);
+    printf("To'rtburchak yuzasi: %.2f\n", yuza);
+
+    return 0;
+}

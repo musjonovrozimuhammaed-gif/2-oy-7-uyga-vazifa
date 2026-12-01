@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+struct Student {
+    char name[50];
+    int age;
+    float score;
+};
+int main() {
+    struct Student sinf[3];
+    for (int i = 0; i < 3; i++) {
+        printf("\n%d-o'quvchi ma'lumotlarini kiriting:\n", i + 1);
+        printf("Ism: ");
+        scanf("%49s", sinf[i].name);
+        printf("Yosh: ");
+        scanf("%d", &sinf[i].age);
+        printf("Ball: ");
+        scanf("%f", &sinf[i].score);
+    }
+    printf("\n--- Sinf o'quvchilari ---\n");
+    for (int i = 0; i < 3; i++) {
+        printf("%d. %s | Yosh: %d | Ball: %.2f\n",
+               i + 1, sinf[i].name, sinf[i].age, sinf[i].score);
+    }
+    return 0;
+}

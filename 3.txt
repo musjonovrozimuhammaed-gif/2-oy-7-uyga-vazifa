@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+struct Car {
+    char brand[50];
+    int year;
+    double price;
+};
+int main() {
+    struct Car c1 = {
+        .price = 24500.0,
+        .brand = "Chevrolet",
+        .year = 2024
+    };
+    printf("Brend: %s\n", c1.brand);
+    printf("Yil: %d\n", c1.year);
+    printf("Narx: %.2f\n", c1.price);
+
+    return 0;
+}

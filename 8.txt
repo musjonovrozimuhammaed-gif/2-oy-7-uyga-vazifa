@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+struct Employee {
+    char name[50];
+    int age;
+    double salary;
+};
+void xodimniChiqar(struct Employee emp) {
+    printf("\n--- Xodim ma'lumotlari ---\n");
+    printf("Ism: %s\n", emp.name);
+    printf("Yosh: %d\n", emp.age);
+    printf("Oylik: %.2f\n", emp.salary);
+}
+int main() {
+    struct Employee emp1;
+    printf("Xodim ismini kiriting: ");
+    scanf("%49s", emp1.name);
+    printf("Yoshini kiriting: ");
+    scanf("%d", &emp1.age);
+    printf("Oyligini kiriting: ");
+    scanf("%lf", &emp1.salary);
+    xodimniChiqar(emp1);
+    return 0;
+}

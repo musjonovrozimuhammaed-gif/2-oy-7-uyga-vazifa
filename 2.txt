@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+struct Phone {
+    char brand[50];
+    char model[50];
+    double price;
+};
+
+int main() {
+    struct Phone p1 = {"Samsung", "Galaxy S21 ultira 5G", 500};
+
+    printf("Brend: %s\n", p1.brand);
+    printf("Model: %s\n", p1.model);
+    printf("Narx: %.2f\n", p1.price);
+
+    return 0;
+}

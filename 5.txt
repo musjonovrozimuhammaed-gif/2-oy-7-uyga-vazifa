@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <string.h>
+
+struct University {
+    char name[100];
+    char city[50];
+};
+struct Student {
+    char name[50];
+    int age;
+    struct University university;
+};
+int main() {
+    struct Student s1 = {
+        "Ro'zimuhammad",
+        20,
+        {"Toshkent axborot texnologiyalari universiteti", "Toshkent"}
+    };
+    printf("Talaba: %s\n", s1.name);
+    printf("Yosh: %d\n", s1.age);
+    printf("Universitet: %s\n", s1.university.name);
+    printf("Shahar: %s\n", s1.university.city);
+
+    return 0;
+}

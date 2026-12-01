@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+typedef struct {
+    char name[50];
+    int age;
+    int scores[3];
+} Player;
+int jamiBall(Player p) {
+    int jami = 0;
+    for (int i = 0; i < 3; i++) {
+        jami += p.scores[i];
+    }
+    return jami;
+}
+int main() {
+    Player p1;
+    printf("O'yinchi ismini kiriting: ");
+    scanf("%49s", p1.name);
+    printf("Yoshini kiriting: ");
+    scanf("%d", &p1.age);
+    for (int i = 0; i < 3; i++) {
+        printf("%d-o'yin natijasini kiriting: ", i + 1);
+        scanf("%d", &p1.scores[i]);
+    }
+    int natija = jamiBall(p1);
+    printf("\nO'yinchi: %s (Yosh: %d)\n", p1.name, p1.age);
+    printf("Jami ball: %d\n", natija);
+    return 0;
+}
